@@ -1,0 +1,8 @@
+{
+  "admin": {
+    "salt": "8cddaa87be7bc090ab583137a744b014",
+    "hash": "25e366ead4e7d22c967e823ac7f7df36bd9f59334f9f2ec25c514da78a7141da",
+    "role": "admin",
+    "must_change": true
+  }
+}
