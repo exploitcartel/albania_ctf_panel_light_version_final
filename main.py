@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Albania CTF Panel — Main API
-© exploitcartel | Albania Team #85 | CyberChallenge.IT 2026
+© Edison Plaku | Albania Team #85 | CyberChallenge.IT 2026
 """
 from __future__ import annotations
 import sys, json, re, time, subprocess, datetime
@@ -76,7 +76,7 @@ async def broadcast(msg: dict):
 # ── HEALTH ────────────────────────────────────────────────────
 @app.get("/api/health")
 def health():
-    return {"status": "ok", "version": "3.0.0", "panel": "Albania CTF © exploitcartel"}
+    return {"status": "ok", "version": "3.0.0", "panel": "Albania CTF © Edison Plaku"}
 
 @app.get("/")
 def root():

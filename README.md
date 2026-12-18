@@ -1,5 +1,5 @@
 # 🦅 Albania CTF Panel v3.0.0
-**© exploitcartel | Albania Team #85 | CyberChallenge.IT 2026**
+**© Edison Plaku | Albania Team #85 | CyberChallenge.IT 2026**
 
 ## Quick Start
 

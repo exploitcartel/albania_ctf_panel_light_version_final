@@ -1,6 +1,6 @@
 """
 Albania CTF Panel — Auth & Audit Module
-© exploitcartel
+© Edison Plaku
 """
 from __future__ import annotations
 import hashlib, hmac, json, os, secrets, time
