@@ -1,6 +1,6 @@
 #!/bin/bash
 # Albania CTF Panel — Installer
-# © Edison Plaku | Albania Team #85
+# © exploitcartel | Albania Team #85
 
 set -e
 RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'; NC='\033[0m'
@@ -14,7 +14,7 @@ echo " \__\_\\__/ __|(_-<| '  \| || | \___| |_| |___|"
 echo "         |_|  /__/|_|_|_|_|\__/    v3.0.0"
 echo -e "${NC}"
 echo -e "${CYAN}Albania CTF Panel Installer${NC}"
-echo -e "${YELLOW}© Edison Plaku | Albania Team #85 | Attack&Defense 2026${NC}"
+echo -e "${YELLOW}© exploitcartel | Albania Team #85 | Attack&Defense 2026${NC}"
 echo ""
 
 # Check root

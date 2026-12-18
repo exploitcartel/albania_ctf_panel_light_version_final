@@ -1,7 +1,7 @@
 """
 Albania CTF Panel — Tools Module
 Tulip | S4DFarm | LDF | PCAP Sync | Services Pull
-© Edison Plaku | Attack&Defense
+© exploitcartel | Attack&Defense
 """
 from __future__ import annotations
 import shlex, subprocess, time, datetime, signal, threading

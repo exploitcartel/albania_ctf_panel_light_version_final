@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Albania CTF Panel — Config manager
-© Edison Plaku | Albania Team #85 | Attack&Defense
+© exploitcartel | Albania Team #85 | Attack&Defense
 """
 
 import json
